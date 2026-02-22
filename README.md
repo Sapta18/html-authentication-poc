@@ -17,4 +17,4 @@ This project contains 5 basic HTML pages demonstrating a simple authentication f
 Open login.html in a browser and navigate through the links.
 
 ## Author
-Your Name
+Sukanya
