@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Login Page</title>
+        
+    </head>
+    <body>
+        <center>
+        <h2>Login Page</h2>
+        <form>
+        <label>Enter Email</label>
+        <input type="Email" placeholder="Enter Your Email" required><br><br>
+        <label>Enter Password</label>
+        <input type="password" placeholder="Enter Your Password" required><br><br>
+        <label>Enter Number</label>
+        <input type="number" placeholder="Enter Number" required><br><br>
+        <label>Choose Your Gender</label><br>
+        <label for="gendermale">Male</label>
+        <input type="radio" name="gender" value="male" id="genderMale"><br>
+        <label for="genderFemale">FeMale</label>
+        <input type="radio" name="gender" value="Female" id="genderFeMale"><br><br>
+        <label>Choose your Hobbies</label><br>
+        <label for="singing">Singing</label>
+        <input type="checkbox" name="Hobbies" value="singing" id="singingId">
+         <label for="Dancing">Dancing</label>
+        <input type="checkbox" name="Hobbies" value="Dancing" id="DancingId">
+         <label for="Cooking">Cooking</label>
+        <input type="checkbox" name="Hobbies" value="Cooking" id="CookingId"><br><br>
+        <label for="CourseId">Select Your Course</label>
+        <select id="CourseId" value="Course">
+            <optgroup label="Enginerring">
+                <option>ECE</option>
+                <option>CSE</option>
+                <option>AIML</option>
+                <option>AIDS</option>
+            </optgroup>
+            <optgroup label="Commerce">
+                <option>BCA</option>
+                <option>B.COM</option>
+                <option>BBA</option>
+            </optgroup>
+        </select><br><br>
+        <label for="SubjectId">Subjects</label><br>
+        <select id="SubjectId" name="Subjects" multiple>
+            <option>Network Theory</option>
+            <option>DSDV</option>
+            <option>EMI</option>
+            <option>Ethical Hacking</option>
+        </select><br><br>
+        <label for="dobId">Date of Birth</label><br>
+        <input type="date" id="dobId" name="dobId"><br><br>
+        <label for="theme"></label>
+        <input type="color" id="theme" name="theme"><br><br>
+        <input type="reset" value="reset">
+
+        <input type="submit" value="Login">
+        
+        </form>
+        <p>
+            <a href="forgot.html">Forgot Password?</a>
+        </p>
+
+        </center>
+        
+    </body>
+</html>
